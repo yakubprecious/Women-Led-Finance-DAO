@@ -9,6 +9,16 @@ requirements = []
 path = 'contracts/Shedao.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.investment-clubs]
+path = 'contracts/investment-clubs.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.mentorship]
+path = 'contracts/mentorship.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
